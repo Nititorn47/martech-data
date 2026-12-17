@@ -1116,6 +1116,19 @@ const MARTECH_COMPANIES = [
     website: "https://biztoptier.com",
     description: "Biz Toptier เอเจนซี่และผู้ให้บริการโซลูชันดิจิทัลครบวงจร ทั้ง Digital Marketing (Google Ads, Social Media, Content Strategy), พัฒนาเว็บไซต์ ซอฟต์แวร์ แอปพลิเคชัน, ที่ปรึกษากลยุทธ์ Digital Transformation และแพลตฟอร์มเชื่อมโยงเครือข่ายธุรกิจ B2B",
     tags: ["Digital Agency", "Software Development", "Consulting", "Performance Marketing", "AI"]
+  },
+  {
+    id: "turn-cloud",
+    nameTh: "บริษัท เทิร์น คลาวด์ (ไทยแลนด์) จำกัด",
+    nameEn: "TURN CLOUD (THAILAND) CO., LTD.",
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/TCTH-Logo.png",
+    businessType: "Tech Platform",
+    contact: "",
+    phone: "",
+    email: "sales@turn2cloud.com",
+    website: "https://www.turn2cloud.com/en",
+    description: "Turn Cloud (Turn2Cloud) ผู้ให้บริการแพลตฟอร์ม Digital Transformation และ OMO ครบวงจร ผสานเทคโนโลยี RetailTech, MarTech, FinTech และ AI ครอบคลุมระบบบริหารศูนย์การค้า (TCMS), ระบบลูกค้าสัมพันธ์ (TCRM), Smart POS (TPOS/TShop), ระบบชำระเงิน (OLink/HOYABOX) และระบบวิเคราะห์ข้อมูลธุรกิจ (iFore)",
+    tags: ["Tech Platform", "CRM", "Data Analytics", "AI", "Cloud", "POS"]
   }
 ];
 
