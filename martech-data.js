@@ -114,7 +114,7 @@ const MARTECH_COMPANIES = [
     id: "3ds-interactive", 
     nameTh: "บริษัท ทรีดีเอส อินเตอร์แอคทีฟ จำกัด", 
     nameEn: "3DS Interactive Co., Ltd.", 
-    logo: "https://martechthai.org/wp-content/uploads/2024/03/Company-Logo-18.png", 
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/logopam.svg", 
     businessType: "Tech Platform", 
     contact: "ชนัญญา เลาหะพันธุ์", 
     phone: "090-983-2659", 
