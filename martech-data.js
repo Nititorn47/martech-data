@@ -387,7 +387,7 @@ const MARTECH_COMPANIES = [
     id: "asap-project", 
     nameTh: "บริษัท เอแซป โปรเจคท์ จำกัด", 
     nameEn: "ASAP Project", 
-    logo: "https://martechthai.org/wp-content/uploads/2024/03/Company-Logo-50.png", 
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/logo-ASAP-Project-New.png", 
     businessType: "Agency", 
     contact: "ธิติ คุณาจิตพิมล", 
     phone: "094-551-9876", 
@@ -1129,6 +1129,32 @@ const MARTECH_COMPANIES = [
     website: "https://www.turn2cloud.com/en",
     description: "Turn Cloud (Turn2Cloud) ผู้ให้บริการแพลตฟอร์ม Digital Transformation และ OMO ครบวงจร ผสานเทคโนโลยี RetailTech, MarTech, FinTech และ AI ครอบคลุมระบบบริหารศูนย์การค้า (TCMS), ระบบลูกค้าสัมพันธ์ (TCRM), Smart POS (TPOS/TShop), ระบบชำระเงิน (OLink/HOYABOX) และระบบวิเคราะห์ข้อมูลธุรกิจ (iFore)",
     tags: ["Tech Platform", "CRM", "Data Analytics", "AI", "Cloud", "POS"]
+  },
+  {
+    id: "scbx",
+    nameTh: "บริษัท เอสซีบี เอกซ์ จำกัด (มหาชน)",
+    nameEn: "SCB X PUBLIC COMPANY LIMITED",
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/SCBx.jpg",
+    businessType: "Tech Platform",
+    contact: "",
+    phone: "02-180-8155",
+    email: "ir@scbx.com",
+    website: "https://www.scbx.com/th/",
+    description: "SCBX กลุ่มธุรกิจเทคโนโลยีทางการเงินระดับภูมิภาค (Financial Technology Group) ขับเคลื่อนด้วยเทคโนโลยี ข้อมูล และ AI ครอบคลุมธุรกิจธนาคาร (SCB), สินเชื่อดิจิทัล (CardX, AutoX, MONIX, ABACUS digital), แพลตฟอร์มและเทคโนโลยี (InnovestX, SCB 10X, Token X, PointX) รวมถึง SCB TechX และ SCB DataX",
+    tags: ["FinTech", "Tech Platform", "AI", "Data Analytics", "Cloud"]
+  },
+  {
+    id: "zortout",
+    nameTh: "บริษัท ซอร์ทเอาท์ จำกัด",
+    nameEn: "ZORTOUT CO., LTD.",
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/Zort.jpg",
+    businessType: "Tech Platform",
+    contact: "",
+    phone: "02-026-6423",
+    email: "support@zortout.com",
+    website: "https://zortout.com/",
+    description: "ZORT แพลตฟอร์มระบบจัดการออเดอร์และสต๊อกสินค้าครบวงจรบนคลาวด์ (OMS) สำหรับธุรกิจ E-Commerce และ Social Commerce รองรับการเชื่อมต่อ Marketplace ขนส่งชั้นนำ ระบบขายหน้าร้าน ZORT POS รวมถึงรายงานวิเคราะห์ยอดขายและบัญชี",
+    tags: ["E-Commerce", "Tech Platform", "Social Commerce", "POS", "Cloud"]
   }
 ];
 
