@@ -1155,6 +1155,19 @@ const MARTECH_COMPANIES = [
     website: "https://zortout.com/",
     description: "ZORT แพลตฟอร์มระบบจัดการออเดอร์และสต๊อกสินค้าครบวงจรบนคลาวด์ (OMS) สำหรับธุรกิจ E-Commerce และ Social Commerce รองรับการเชื่อมต่อ Marketplace ขนส่งชั้นนำ ระบบขายหน้าร้าน ZORT POS รวมถึงรายงานวิเคราะห์ยอดขายและบัญชี",
     tags: ["E-Commerce", "Tech Platform", "Social Commerce", "POS", "Cloud"]
+  },
+  {
+    id: "pi-r-square",
+    nameTh: "บริษัท ไพ อาร์ สแควร์ จำกัด",
+    nameEn: "PI R SQUARE Co., Ltd.",
+    logo: "https://martechthai.org/wp-content/uploads/2026/12/PiR-SQUARE-Logo.png",
+    businessType: "Tech Platform",
+    contact: "",
+    phone: "",
+    email: "contact@pirsquare.net",
+    website: "https://www.pirsquare.net/",
+    description: "PI R SQUARE ที่ปรึกษาและผู้พัฒนาโซลูชัน AI และเทคโนโลยีสำหรับองค์กร (AI Consultancy & Creative Tech) เจ้าของแพลตฟอร์ม SmartLoop และระบบประมวลผลเอกสารอัตโนมัติ ConDoc พร้อมบริการพัฒนาเว็บไซต์ แอปพลิเคชัน UX/UI และหลักสูตรอบรม AI สำหรับองค์กรผ่าน PiR Academy",
+    tags: ["AI", "Tech Platform", "Software Development", "Consulting", "Training"]
   }
 ];
 
